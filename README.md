@@ -23,11 +23,21 @@ O objetivo principal é demonstrar a separação entre interface, lógica e dado
 
 O projeto foi dividido em partes para facilitar a organização:
 
-- main.dart: ponto de entrada do aplicativo, responsável por iniciar o app e definir a primeira tela
-- models: contém a estrutura dos dados, como o modelo de usuário
-- data: simula um banco de dados em memória
-- viewmodels: responsável pela lógica do sistema, como validação de login e cadastro
-- views: telas do aplicativo (login, cadastro, splash e home)
+lib/: contém toda a estrutura do aplicativo
+main.dart: ponto de entrada, inicializa o app com runApp
+app/: configuração global da aplicação
+app_widget.dart: define o MaterialApp (rotas, tema, navegação)
+user_store.dart: armazenamento de dados mockados em memória
+features/: organização por funcionalidades
+auth/: autenticação
+model/user_model.dart: estrutura dos dados do usuário
+view/login_page.dart: tela de login
+view/register_page.dart: tela de cadastro
+home/:
+view/home_page.dart: tela principal após login
+splash/:
+view/splash_page.dart: tela inicial e controle de fluxo
+Arquitetura: baseada em separação por responsabilidades e organização por features, garantindo modularidade e manutenção facilitada.
 
 ---
 
